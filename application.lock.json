@@ -1,7 +1,7 @@
 {
-  "id" : "app-eholdings-1.1.0-SNAPSHOT.100200000012780",
+  "id" : "app-eholdings-1.1.0-SNAPSHOT.100200000012782",
   "name" : "app-eholdings",
-  "version" : "1.1.0-SNAPSHOT.100200000012780",
+  "version" : "1.1.0-SNAPSHOT.100200000012782",
   "description" : "eHoldings Application",
   "modules" : [ {
     "id" : "mod-kb-ebsco-java-8.0.0-SNAPSHOT.2436",
@@ -9,9 +9,9 @@
     "version" : "8.0.0-SNAPSHOT.2436"
   } ],
   "uiModules" : [ {
-    "id" : "folio_eholdings-11.2.1099000000000996",
+    "id" : "folio_eholdings-11.2.1099000000001006",
     "name" : "folio_eholdings",
-    "version" : "11.2.1099000000000996"
+    "version" : "11.2.1099000000001006"
   }, {
     "id" : "folio_plugin-find-package-title-7.1.1099000000000165",
     "name" : "folio_plugin-find-package-title",
@@ -760,7 +760,7 @@
     }
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_eholdings-11.2.1099000000000996",
+    "id" : "folio_eholdings-11.2.1099000000001006",
     "name" : "FOLIO UI module for eHoldings",
     "requires" : [ {
       "id" : "eholdings",
